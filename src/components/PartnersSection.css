@@ -1,0 +1,38 @@
+.partners-section {
+  background-color: #c8d9df;
+  padding: 10px 100px 0px 100px;
+  text-align: center;
+}
+
+/* Title */
+.partners-section h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 50px;
+  color: #003366;
+  text-decoration: underline;
+}
+
+/* White grid container */
+.partners-container {
+  background: #ffffff;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border: 1px solid #dcdcdc;
+}
+
+/* Each cell */
+.partner-card {
+  border: 1px solid #e5e5e5;
+  padding: 40px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Logo */
+.partner-card img {
+  max-width: 150px;
+  max-height: 90px;
+  object-fit: contain;
+}

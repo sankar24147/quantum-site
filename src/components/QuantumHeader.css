@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.header-wrapper {
+  background-color: #c8d9df;   /* light bluish background */
+  padding: 0px 60px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Top Section */
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 60px;
+}
+
+.title-section {
+  text-align: right;
+}
+
+.title-section h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #001a72; /* dark blue */
+  margin: 0;
+  line-height: 1.2;
+}
+
+.title-section p {
+  margin-top: 0px;
+  font-size: 18px;
+  color: #001a72;
+}
+
+/* Divider */
+hr {
+  border: none;
+  border-top: 2px solid #bfa0a0;
+  margin: 0;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);  
+}
+
+/* Navigation */
+.nav-section {
+    margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 22px;
+  color: #002b5b;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-links li:hover {
+  text-decoration: none;   /* remove underline */
+  color: #bf7a0a;          /* new hover color (blue shade) */
+}
+
+/* Upcoming */
+.upcoming {
+  margin-top: 13px;
+  margin-bottom: 10px;
+  font-size: 24px;
+  color: #002b5b;
+  cursor: pointer;
+}

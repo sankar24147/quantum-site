@@ -1,0 +1,42 @@
+.footer-section {
+  background-color: #c8d9df;
+  padding: 40px 80px;
+  position: relative;
+}
+
+/* Center text */
+.footer-content {
+  text-align: center;
+}
+
+.footer-content p {
+  font-size: 18px;
+  color: #003366;
+}
+
+.footer-content a {
+  color: #003366;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+/* Scroll to top button */
+.scroll-top-btn {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #0c1b33;
+  color: white;
+  border: none;
+  width: 55px;
+  height: 55px;
+  border-radius: 8px;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+  background-color: #162a4d;
+}

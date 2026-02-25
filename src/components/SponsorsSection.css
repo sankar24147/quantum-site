@@ -1,0 +1,32 @@
+.sponsors-section {
+  background-color: hsl(196, 26%, 83%);   /* light bluish background */
+  padding: 20px 0px 10px 20px;
+  text-align: center;
+}
+
+/* Heading */
+.sponsors-section h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #003366;
+  text-decoration: underline;
+}
+
+/* Logo container */
+.sponsor-logo img {
+  width: 450px;     /* adjust based on your logo */
+  max-width: 90%;
+}
+
+@media (max-width: 1200px) {
+  .partners-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .partners-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

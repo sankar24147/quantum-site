@@ -1,0 +1,76 @@
+.about-section {
+  position: relative;
+  height: 668px;
+  overflow: hidden;
+  color: white;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 30, 55, 0.98) 0%,
+      rgba(3, 30, 55, 0.95) 35%,
+      rgba(3, 30, 55, 0.75) 55%,
+      rgba(3, 30, 55, 0.45) 75%,
+      rgba(3, 30, 55, 0.15) 90%,
+      rgba(3, 30, 55, 0.0) 100%
+    ),
+    url("./../public/images/quantum-bg.jpg");
+
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+}
+
+/* Layout */
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px 120px 0 114px;
+}
+
+/* LEFT */
+.about-left {
+  width: 52%;
+  max-width: 650px;
+}
+
+.about-left h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.about-left p {
+  font-size: 22px;
+  line-height: 1.4;
+  margin-bottom: 8px;
+  color: rgba(255,255,255,0.92);
+}
+
+/* RIGHT */
+.about-right {
+  width: 42%;
+  display: flex;
+  justify-content: center;
+  margin-top: 180px;
+}
+
+.about-right img {
+  width: 520px;
+  padding: 1px;
+  background: #ffffff;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.45);
+}
+
+/* Bottom angled section */
+.angled-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: #c8d9df;
+  clip-path: polygon(0 75%, 100% 0, 100% 100%, 0% 100%);
+}
