@@ -1,0 +1,31 @@
+.impact-section {
+  background-color: white;
+  padding: 40px 10px;
+}
+
+.impact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: center;
+}
+
+/* IMAGE */
+.impact-image img {
+  width: 100%;
+  max-width: 520px;
+  display: block;
+}
+
+/* CONTENT */
+.impact-content h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.impact-content p {
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}

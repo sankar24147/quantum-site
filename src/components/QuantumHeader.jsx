@@ -1,4 +1,5 @@
 import "./QuantumHeader.css"
+import { Link } from "react-router-dom";
 
 function QuantumHeader() {
   return (
@@ -25,8 +26,8 @@ function QuantumHeader() {
       {/* Navigation */}
       <div className="nav-section">
         <ul className="nav-links">
-          <li>People</li>
-          <li>QInfo</li>
+          <li><Link to="/people">People</Link></li>
+          <li><Link to="/qinfo">QInfo</Link></li>
           <li>QCommunication</li>
           <li>QComputing</li>
           <li>Education</li>

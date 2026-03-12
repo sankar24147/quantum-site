@@ -1,0 +1,13 @@
+.section-title-wrapper {
+  width: 100%;
+  background-color: white;
+  padding: 20px 20px;
+  text-align: center;
+}
+
+.section-title-wrapper h2 {
+  font-size: 34px;
+  font-weight: 500;
+  color: #0f4c75;
+  letter-spacing: 0.5px;
+}

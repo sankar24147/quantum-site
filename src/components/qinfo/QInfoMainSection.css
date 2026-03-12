@@ -1,0 +1,62 @@
+.qinfo-wrapper {
+  background-color: white;
+  padding: 80px 69px;
+
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 10px;
+}
+
+/* SIDEBAR */
+.qinfo-sidebar {
+    margin-left: 0px;
+  font-size: 18px;
+}
+
+.sidebar-group {
+  margin-bottom: 70px;
+}
+
+.qinfo-sidebar h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.qinfo-sidebar ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.qinfo-sidebar li {
+  margin-bottom: 14px;
+}
+
+.qinfo-sidebar a {
+  color: #0f4c75;
+  text-decoration: underline;
+}
+
+/* CONTENT AREA */
+.qinfo-content h1 {
+  font-size: 44px;
+  font-weight: 400;
+  color: #0f4c75;
+  line-height: 1.3;
+  margin-bottom: 80px;
+}
+
+/* DIAGRAM */
+.qinfo-diagram {
+  /* text-align: center; */
+}
+
+.qinfo-diagram img {
+  width: 100%;
+  max-width: 520px;
+}
+
+.qinfo-diagram p {
+  margin-top: 18px;
+  font-size: 18px;
+}

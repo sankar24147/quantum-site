@@ -1,0 +1,12 @@
+.simple-footer {
+  width: 100%;
+  background-color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.simple-footer p {
+  font-size: 20px;
+  color: #111;
+  margin: 0;
+}

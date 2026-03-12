@@ -1,0 +1,40 @@
+.broad-areas-section {
+  background-color: white;
+  padding: 0px 0px;
+  display: flex;
+  justify-content: center;
+}
+
+.broad-areas-content {
+  max-width: 700px;
+  width: 100%;
+}
+
+/* Title */
+.broad-areas-content h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+/* List */
+.broad-areas-content ul {
+  list-style-type: square;
+  padding-left: 25px;
+}
+
+.broad-areas-content li {
+  margin-bottom: 18px;
+  font-size: 18px;
+}
+
+/* Blue links */
+.broad-areas-content a {
+  color: #0f4c75;
+  text-decoration: none;
+}
+
+.broad-areas-content a:hover {
+  text-decoration: underline;
+}

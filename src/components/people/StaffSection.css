@@ -1,0 +1,48 @@
+.staff-section {
+  background-color: #e6e6e6;
+  padding: 80px 100px;
+  text-align: center;
+}
+
+/* GRID */
+.staff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 70px 60px;
+  justify-items: center;
+}
+
+/* CARD */
+.staff-card {
+  max-width: 260px;
+}
+
+/* IMAGE */
+.staff-card img {
+  width: 260px;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* NAME */
+.staff-name {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: 500;
+  color: #111;
+}
+
+/* ROLE */
+.staff-role {
+  margin-top: 18px;
+  font-size: 16px;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* EMAIL */
+.staff-email {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #111;
+}

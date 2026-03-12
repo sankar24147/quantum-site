@@ -1,0 +1,48 @@
+.faculty-section {
+  background-color: #e6e6e6;
+  padding: 100px 80px;
+  text-align: center;
+}
+
+.faculty-title {
+  font-size: 36px;
+  font-weight: 500;
+  color: #0f4c75;
+  margin-bottom: 70px;
+}
+
+/* GRID */
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 60px 50px;
+  justify-items: center;
+}
+
+/* CARD */
+.faculty-card {
+  max-width: 220px;
+}
+
+.faculty-card img {
+  width: 220px;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* NAME */
+.faculty-name {
+  display: block;
+  margin-top: 18px;
+  font-size: 18px;
+  color: #0f4c75;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+/* DEPARTMENT */
+.faculty-dept {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #333;
+}

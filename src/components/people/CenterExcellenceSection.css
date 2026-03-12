@@ -1,0 +1,16 @@
+.center-excellence {
+  width: 100%;
+  background-color: white;   /* light grey like screenshot */
+  padding: 90px 20px;         /* large vertical spacing */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.center-excellence h2 {
+  font-size: 38px;
+  font-weight: 400;            /* thin look */
+  color: #0f4c75;              /* deep blue */
+  letter-spacing: 0.5px;
+}
